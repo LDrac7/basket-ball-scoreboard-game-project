@@ -1,0 +1,279 @@
+/* GENERAL */
+body {
+    margin: 80px 0;
+}
+
+a {
+    text-decoration: none;
+}
+
+button:hover {
+    background-color: #D3D3D3;
+    cursor: pointer;
+}
+
+h1 {
+    font-size: 80px;
+    font-weight: bold;
+    color: white;
+    margin-bottom: 50px;
+    text-shadow: 0 0 10px black;
+}
+
+@font-face {
+    font-family: "digital-font";
+    src: url("./assets/fonts/cursed-timer-ulil-font/CursedTimerUlil-Aznm.ttf");
+}
+
+
+
+/* HOMEPAGE */
+#homepage {
+    width: 100%;
+    height: 900px;
+    background-image: url(./assets/images/home-img.png);
+    background-position: center; 
+    background-repeat: no-repeat; 
+    background-size: cover;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+#home-btn {
+    padding: 10px;
+    width: 250px;
+    height: 80px;
+    border: 0;
+    border-radius: 8px;
+    box-shadow: 0 0 10px black;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+
+
+
+/* TIME-SELECT */
+#time-page {
+    width: 100%;
+    height: 900px;
+    background-image: url(./assets/images/timer-img.png);
+    background-position: center; 
+    background-repeat: no-repeat; 
+    background-size: cover;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+#timers {
+    height: 300px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+.time-btn {
+    padding: 10px;
+    width: 250px;
+    height: 80px;
+    border: 0;
+    border-radius: 8px;
+    box-shadow: 0 0 10px black;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+
+
+
+/* SCOREBOARD */
+#scoreboard-page {
+    width: 100%;
+    height: 900px;
+    background-image: url(./assets/images/scoreboard-img.png);
+    background-position: center; 
+    background-repeat: no-repeat; 
+    background-size: cover;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#scoreboard {
+    margin: 0;
+    padding-bottom: 80px;
+    width: 800px;
+    height: 115 / 77;
+    background-color: #1B244A;
+    box-shadow: 0 0 5px #EEEEEE;
+    border-radius: 80px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+#time-container {
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+#time-box {
+    margin: 0;
+    padding: 5px 0 0 0;
+    width: 120px;
+    height: 45px;
+    background-color: #080001;
+}
+
+#teams-container {
+    width: 800px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+#home-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+#A-box {
+    width: 216px;
+    aspect-ratio: 31 / 24;
+    background-color: #080001;
+}
+
+#guest-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+#B-box {
+    width: 216px;
+    aspect-ratio: 31 / 24;
+    background-color: #080001;
+}
+
+.mini-box {
+    margin-top: 40px;
+    width: 216px;
+    aspect-ratio: 31 / 9;
+
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.box {
+    width: 63px;
+    height: 63px;
+    border: 2px solid #9AABD8;
+    border-radius: 5px;
+    color: #9AABD8;
+    align-items: center;
+}
+
+.container-font {
+    color: #EEEEEE;
+    text-shadow: 0 0 5px black;
+}
+
+.box-borders {
+    border: 1px solid #9AABD8;
+    border-radius: 5px;
+}
+
+.box-text-align {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+
+.timer-font {
+    font-size: 30px;
+    font-family: "digital-font";
+    color: #F94F6D;
+    -webkit-text-stroke: 0.3px #9AABD8;
+}
+
+.big-box-font {
+    padding-top: 30px;
+    font-size: 127px;
+    font-family: "digital-font";
+    color: #F94F6D;
+    -webkit-text-stroke: 1px #9AABD8;
+}
+
+.small-box-font {
+    font-size: 28px;
+    font-family: "digital-font";
+}
+
+.teams-font {
+    font-size: 45px;
+}
+
+#A1:hover,
+#A2:hover,
+#A3:hover,
+#B1:hover,
+#B2:hover,
+#B3:hover {
+    background-color: #9AABD8;
+    color: #1B244A;
+    cursor: pointer;
+}
+
+
+
+/* GAME-OVER PAGE */
+#game-over {
+    width: 100%;
+    height: 900px;
+    background-image: url(./assets/images/game-over-img.png);
+    background-position: center; 
+    background-repeat: no-repeat; 
+    background-size: cover;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+#game-outcome {
+    font-size: xx-large;
+    color: white;
+}
+
+.game-over-stats {
+    margin-top: 10px;
+    font-size: x-large;
+    color: white;
+}
+
+#next-page {
+    margin-top: 30px;
+    font-size: x-large;
+    color: white;
+}

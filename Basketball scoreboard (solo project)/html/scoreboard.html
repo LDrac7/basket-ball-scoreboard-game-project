@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <link rel="stylesheet" href="../index.css">
+        <title>scoreboard</title>
+    </head>
+    <body>
+        <div id="scoreboard-page">
+            <div id="scoreboard">
+                <div id="time-container">
+                    <h4 class="container-font">COUNTDOWN</h4>
+                    <div id="time-box" class="box-borders box-text-align timer-font">0</div>
+                </div>
+
+                <div id="teams-container">
+                    <div id="home-container">
+                        <h3 class="container-font teams-font">TEAM A</h3>
+                        <div id="A-box" class="box-borders box-text-align big-box-font">0</div>
+                        <div class="mini-box small-box-font">
+                            <div class="box box-text-align" id="A1" onClick="updateScoreboardA(1)">+1</div>
+                            <div class="box box-text-align" id="A2" onClick="updateScoreboardA(2)">+2</div>
+                            <div class="box box-text-align" id="A3" onClick="updateScoreboardA(3)">+3</div>
+                        </div>
+                    </div>
+
+                    <h3 class="container-font">V/S</h3>
+
+                    <div id="guest-container">
+                        <h3 class="container-font teams-font">TEAM B</h3>
+                        <div id="B-box" class="box-borders box-text-align big-box-font">0</div>
+                        <div class="mini-box small-box-font">
+                            <div class="box box-text-align" id="B1" onClick="updateScoreboardB(1)">+1</div>
+                            <div class="box box-text-align" id="B2" onClick="updateScoreboardB(2)">+2</div>
+                            <div class="box box-text-align" id="B3" onClick="updateScoreboardB(3)">+3</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <script src="../js/index.js"></script>
+    </body>
+</html>
